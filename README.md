@@ -1,3 +1,5 @@
+-[DEMO LINK](https://andrew17-2006.github.io/JavaScript_2048_game/)
+
 # 2048 Game
 
 A browser-based implementation of the classic 2048 puzzle game.
