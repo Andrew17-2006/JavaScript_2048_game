@@ -1,4 +1,30 @@
-# Base layout template with Gulp, SCSS and Stylelint
-1. Create a repo using this template
-1. Replace `<your_account>` and `<repo_name>` with your Github username and the new repo name
-    - [DEMO LINK](https://<your_account>.github.io/<repo_name>/)
+# 2048 Game
+
+A browser-based implementation of the classic 2048 puzzle game.
+
+## How to play
+
+- Press **Start** to begin
+- Use **Arrow keys** to move tiles
+- Merge tiles with the same number to reach **2048**
+- Press **Restart** to start over
+
+## Technologies
+
+- HTML
+- SCSS
+- JavaScript (OOP)
+- Parcel
+
+## Run locally
+```bash
+npm install
+npm start
+```
+
+Open [http://localhost:1234](http://localhost:1234) in your browser.
+
+## Deploy
+```bash
+npm run deploy
+```
